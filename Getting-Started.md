@@ -11,8 +11,8 @@
 ### 1. リポジトリのクローン
 
 ```bash
-git clone https://github.com/yukihina1587/twitchtranslateBot.git
-cd twitchtranslateBot
+git clone https://github.com/yukihina1587/kototsuna-bot.git
+cd kototsuna-bot
 ```
 
 ### 2. 依存ライブラリのインストール

@@ -36,5 +36,5 @@ Twitchのチャットメッセージをリアルタイムで翻訳するBOTで�
 
 ## リンク
 
-- [GitHub リポジトリ](https://github.com/yukihina1587/twitchtranslateBot)
-- [Issues（バグ報告・機能要望）](https://github.com/yukihina1587/twitchtranslateBot/issues)
+- [GitHub リポジトリ](https://github.com/yukihina1587/kototsuna-bot)
+- [Issues（バグ報告・機能要望）](https://github.com/yukihina1587/kototsuna-bot/issues)

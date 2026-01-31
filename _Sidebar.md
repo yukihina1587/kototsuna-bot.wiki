@@ -13,5 +13,5 @@
 - [API参照](API-Reference)
 
 ### リンク
-- [GitHub](https://github.com/yukihina1587/twitchtranslateBot)
-- [Issues](https://github.com/yukihina1587/twitchtranslateBot/issues)
+- [GitHub](https://github.com/yukihina1587/kototsuna-bot)
+- [Issues](https://github.com/yukihina1587/kototsuna-bot/issues)

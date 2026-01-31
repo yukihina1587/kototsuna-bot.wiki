@@ -173,7 +173,7 @@ pip install -r requirements.txt
 
 ## サポート
 
-解決しない場合は、[GitHub Issues](https://github.com/yukihina1587/twitchtranslateBot/issues)で報告してください。
+解決しない場合は、[GitHub Issues](https://github.com/yukihina1587/kototsuna-bot/issues)で報告してください。
 
 報告時に含めると良い情報:
 - OSとPythonのバージョン
