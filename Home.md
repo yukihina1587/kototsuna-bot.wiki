@@ -8,8 +8,19 @@ Twitchのチャットメッセージをリアルタイムで翻訳するBOTで�
 - **VOICEVOX**による日本語読み上げ
 - **Gladia API**によるリアルタイム音声認識
 - Twitchイベント（フォロー、サブスク、Bits等）の検知と通知
+- **OBS連携**: チャットHTMLをブラウザソースで直接読み込み可能
+- **サードパーティエモート**: BTTV / FFZ / 7TV 対応
 
 ## クイックスタート
+
+### EXE版（推奨）
+
+1. [Releases](https://github.com/yukihina1587/kototsuna-bot/releases)から最新の`Kototsuna.exe`をダウンロード
+2. EXEを実行
+3. GUIでTwitch Client IDとDeepL API Keyを設定
+4. トークン認証してBOTを開始
+
+### Python版
 
 1. [セットアップガイド](Getting-Started)を参照してインストール
 2. Twitch Client IDとDeepL API Keyを取得
@@ -28,7 +39,8 @@ Twitchのチャットメッセージをリアルタイムで翻訳するBOTで�
 
 ## 必要なもの
 
-- Python 3.10以上（3.12推奨）
+- **EXE版**: Windows 10/11のみ（追加インストール不要）
+- **Python版**: Python 3.10以上（3.12推奨）
 - Twitchアカウント
 - DeepL APIキー（Free版可）
 - VOICEVOX Engine（オプション）
@@ -37,4 +49,5 @@ Twitchのチャットメッセージをリアルタイムで翻訳するBOTで�
 ## リンク
 
 - [GitHub リポジトリ](https://github.com/yukihina1587/kototsuna-bot)
+- [Releases（ダウンロード）](https://github.com/yukihina1587/kototsuna-bot/releases)
 - [Issues（バグ報告・機能要望）](https://github.com/yukihina1587/kototsuna-bot/issues)

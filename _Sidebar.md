@@ -14,4 +14,5 @@
 
 ### リンク
 - [GitHub](https://github.com/yukihina1587/kototsuna-bot)
+- [Releases](https://github.com/yukihina1587/kototsuna-bot/releases)
 - [Issues](https://github.com/yukihina1587/kototsuna-bot/issues)
