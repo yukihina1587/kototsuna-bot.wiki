@@ -6,7 +6,9 @@
 
 ### 機能
 - [機能一覧](Features)
+- [OBS連携](OBS-Setup)
 - [設定](Configuration)
+- [パフォーマンス](Performance)
 
 ### サポート
 - [トラブルシューティング](Troubleshooting)
@@ -14,5 +16,4 @@
 
 ### リンク
 - [GitHub](https://github.com/yukihina1587/kototsuna-bot)
-- [Releases](https://github.com/yukihina1587/kototsuna-bot/releases)
 - [Issues](https://github.com/yukihina1587/kototsuna-bot/issues)
