@@ -6,6 +6,8 @@
 
 ### 機能
 - [機能一覧](Features)
+- [コマンド一覧](Commands)
+- [VOICEVOXボイス一覧](Voice-List)
 - [OBS連携](OBS-Setup)
 - [設定](Configuration)
 - [パフォーマンス](Performance)
