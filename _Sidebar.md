@@ -8,7 +8,8 @@
 - [機能一覧](Features)
 - [コマンド一覧](Commands)
 - [VOICEVOXボイス一覧](Voice-List)
-- [OBS連携](OBS-Setup)
+- [OBS ブラウザソース設定](OBS-Setup)
+- [OBS WebSocket 連動設定](OBS-WebSocket)
 - [設定](Configuration)
 - [パフォーマンス](Performance)
 
