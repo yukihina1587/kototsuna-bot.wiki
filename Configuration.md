@@ -29,6 +29,9 @@
 | `chat_translation_enabled` | チャット翻訳の有効/無効 | `false` |
 | `translation_filters` | 翻訳スキップワード | `[]` |
 | `translation_dictionary` | カスタム辞書 | `[]` |
+| `commands_enabled` | チャットコマンド機能の有効/無効 | `true` |
+| `translation_batch_size` | バッチ翻訳の最大件数 | `5` |
+| `translation_batch_wait_ms` | バッチ翻訳の待機時間（ms） | `100` |
 
 ### カスタム辞書の形式
 
@@ -38,6 +41,43 @@
   { "source": "kusa", "target": "草" }
 ]
 ```
+
+## コマンド設定
+
+チャットコマンド機能は `config.json` の `commands_enabled` で有効/無効を切り替えます。
+
+| キー | 説明 | デフォルト |
+|-----|------|-----------|
+| `commands_enabled` | コマンド機能の有効/無効 | `true` |
+
+### カスタムコマンド（custom_commands.json）
+
+カスタムコマンドは `custom_commands.json` に保存されます（`config.json` とは別ファイル）。
+
+```json
+{
+  "version": 1,
+  "commands": [
+    {
+      "name": "discord",
+      "response": "Discordはこちら: https://discord.gg/xxx",
+      "permission": 0,
+      "cooldown_global": 5.0,
+      "cooldown_user": 15.0,
+      "enabled": true
+    }
+  ]
+}
+```
+
+| フィールド | 説明 | デフォルト |
+|-----------|------|-----------|
+| `name` | コマンド名（`!`なし） | — |
+| `response` | 応答テンプレート | — |
+| `permission` | 必要権限（0=全員〜4=配信者） | `0` |
+| `cooldown_global` | グローバルクールダウン（秒） | `5.0` |
+| `cooldown_user` | ユーザー別クールダウン（秒） | `15.0` |
+| `enabled` | 有効/無効 | `true` |
 
 ## VOICEVOX設定
 
@@ -95,6 +135,26 @@
 ### バブルスタイル
 
 `classic`, `modern`, `box`, `bubble`, `neon`, `cute`, `minimal`
+
+## アップデート設定
+
+| キー | 説明 | デフォルト |
+|-----|------|-----------|
+| `auto_update_check` | 起動時にアップデートを確認 | `true` |
+| `include_prerelease` | プレリリースも含めて確認 | `false` |
+
+## パフォーマンス設定
+
+| キー | 説明 | デフォルト |
+|-----|------|-----------|
+| `chat_log_history_limit` | ログ履歴の保持上限数 | `1000` |
+| `participant_limit` | 参加者リストの上限数 | `1000` |
+| `auto_restart_enabled` | メモリ超過時の自動再起動 | `false` |
+| `auto_restart_threshold_mb` | 自動再起動のメモリ閾値（MB） | `1000` |
+
+### 自動再起動
+
+`auto_restart_enabled` を `true` にすると、メモリ使用量が `auto_restart_threshold_mb` を超えた時にダイアログを表示し、ユーザーの確認後にアプリケーションを再起動します。
 
 ## 設定ファイルの場所
 
